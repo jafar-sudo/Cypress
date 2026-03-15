@@ -1,0 +1,10 @@
+{
+  "selectors": {
+    "loginLink": "//a[@id='login2']",
+    "usernameInput": "//input[@id='loginusername']",
+    "passwordInput": "//input[@id='loginpassword']",
+    "loginButton": "//button[@onclick='logIn()']",
+    "closeButton": "//div[@id='logInModal']//button[normalize-space()='Close']",
+    "userName": "//a[@id='nameofuser']"
+  }
+}

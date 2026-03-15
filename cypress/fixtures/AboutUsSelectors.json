@@ -1,0 +1,7 @@
+{
+  "aboutLink": "//a[normalize-space()='About us']",
+  "popupTitle": "//h5[@id='videoModalLabel']",
+  "playButton": "//button[@title='Play Video']",
+  "closeTop": "//div[@id='videoModal']//span[@aria-hidden='true'][normalize-space()='×']",
+  "closeBottom": "//div[@id='videoModal']//button[@type='button'][normalize-space()='Close']"
+}

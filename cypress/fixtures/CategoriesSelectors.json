@@ -1,0 +1,13 @@
+{
+  "categories": "//a[@id='cat']",
+  "phones": "//div[@id='contcont']//a[2]",
+  "phone1": "//a[normalize-space()='Samsung galaxy s6']",
+  "laptops": "//div[@id='contcont']//a[3]",
+  "laptop1": "//a[normalize-space()='Sony vaio i5']",
+  "monitors": "//div[@id='contcont']//a[4]",
+  "monitor1": "//a[normalize-space()='Apple monitor 24']",
+  "pageNext": "//button[@id='next2']",
+  "pagePrev": "//button[@id='prev2']",
+  "itemNext": "//a[normalize-space()='MacBook air']",
+  "itemPrev": "//a[normalize-space()='Nokia lumia 1520']"
+}

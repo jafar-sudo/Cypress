@@ -1,0 +1,16 @@
+{
+  "selectors": {
+    "signupLink": "//a[@id='signin2']",
+    "usernameInput": "//input[@id='sign-username']",
+    "passwordInput": "//input[@id='sign-password']",
+    "signupButton": "//button[@onclick='register()']",
+    "closeButton": "//div[@id='signInModal']//button[normalize-space()='Close']"
+  },
+
+  "data": {
+    "invalidUser": {
+      "username": "",
+      "password": ""
+    }
+  }
+}

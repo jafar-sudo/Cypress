@@ -1,0 +1,10 @@
+{
+  "selectors": {
+    "contactLink": "//a[text()='Contact']",
+    "modalTitle": "//h5[@id='exampleModalLabel']",
+    "emailInput": "//input[@id='recipient-email']",
+    "nameInput": "//input[@id='recipient-name']",
+    "messageInput": "//textarea[@id='message-text']",
+    "sendButton": "//button[normalize-space()='Send message']"
+  }
+}

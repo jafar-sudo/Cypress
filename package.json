@@ -12,7 +12,10 @@
     "allure:clear": "rm -r allure-results/ allure-report cypress/screenshots || true",
     "allure:report": "allure generate allure-results --clean -o allure-report",
     "allure:history": "mv -f allure-report/history allure-results/history && rm -r allure-report || true",
-    "allure:open": "allure open allure-report"
+    "allure:open": "allure open allure-report",
+    "cy:run": "cypress run",
+    "start": "npm start"
+
   },
   "devDependencies": {
     "@shelex/cypress-allure-plugin": "^2.41.2",

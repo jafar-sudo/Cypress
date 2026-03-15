@@ -1,0 +1,8 @@
+{
+  "item1": "//a[normalize-space()='Samsung galaxy s6']",
+  "image": "//div[@class='item active']//img",
+  "productName": "//h2[normalize-space()='Samsung galaxy s6']",
+  "itemPrice": "//h3[@class='price-container']",
+  "productDesc": "//h3[@class='price-container']",
+  "addCartButton": "//a[normalize-space()='Add to cart']"
+}

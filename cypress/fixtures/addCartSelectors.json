@@ -1,9 +1,16 @@
 {
-  "productCardTitles": "#tbodyid .card-title",
-  "productLinkXpath": "//a[normalize-space()='{{productName}}']",
-  "addToCartButtonText": "Add to cart",
-  "homeNavLink": "a.nav-link",
-  "homeText": "Home",
-  "cartLink": "#cartur",
-  "cartItemNames": "#tbodyid tr td:nth-child(2)"
+  "selectors": {
+    "cartLink": "#cartur",
+    "cartTableRows": "#tbodyid tr td:nth-child(2)",
+    "homeLink": "a.nav-link:contains('Home')",
+    "addToCartButton": "//a[normalize-space()='Add to cart']"
+  },
+
+  "data": {
+    "products": [
+      "Samsung galaxy s6",
+      "Nokia lumia 1520",
+      "Apple monitor 24"
+    ]
+  }
 }

@@ -1,0 +1,14 @@
+{
+  "selectors": {
+    "name": "//input[@id='name']",
+    "country": "//input[@id='country']",
+    "city": "//input[@id='city']",
+    "card": "//input[@id='card']",
+    "month": "//input[@id='month']",
+    "year": "//input[@id='year']",
+    "purchaseButton": "//button[normalize-space()='Purchase']",
+    "confirmPurchase": "//h2[normalize-space()='Thank you for your purchase!']",
+    "cart": "//a[@id='cartur']",
+    "placeOrderButton": "//button[normalize-space()='Place Order']"
+  }
+}

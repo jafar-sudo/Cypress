@@ -1,35 +1,42 @@
-import ContactPage from "../pages/ContactPage";
+// Import the Contact page object
+import ContactPage from "../pages/ContactPage.js";
 
-const contactpage = new ContactPage();
+// Create an instance of ContactPage
+const contactPage = new ContactPage();
 
 describe('Contact Form Test', () => {
-  it('should submit contact form using fixture data', () => {
-    cy.visit('/'); // baseUrl defined in cypress.config.js
 
-    cy.fixture('contactData').then((data) => {
-      const user = data.valid[0];
-      contactpage.fillContactForm(user);
+  let contactSelectors;
 
-      // Verify alert message
-      cy.on('window:alert', (txt) => {
-        expect(txt).to.contains('Thanks for the message');
-      });
+  beforeEach(() => {
+    // Load ONLY selectors from fixture
+    cy.fixture('ContactPageSelectors').then((fixture) => {
+      contactSelectors = fixture.selectors;
+    });
+
+    // Visit the application home page
+    cy.visit(Cypress.env('baseUrl'));
+  });
+
+  it('should submit contact form with valid data', () => {
+    // Get valid user data from env file
+    const validUser = Cypress.env('contactValidUser');
+
+    contactPage.fillContactForm(contactSelectors, validUser);
+
+    cy.on('window:alert', (txt) => {
+      expect(txt).to.contains('Thanks for the message');
     });
   });
-});
 
-describe('Invalid Contact details', () => {
-  it('should accept invalid data from fixture', () => {
-    cy.visit('/');
+  it('should submit contact form with invalid data', () => {
+    // Get invalid user data from env file
+    const invalidUser = Cypress.env('contactInvalidUser');
 
-    cy.fixture('contactData').then((data) => {
-      const user = data.invalid[0];
-      contactpage.fillContactForm(user);
+    contactPage.fillContactForm(contactSelectors, invalidUser);
 
-      // Verify alert message
-      cy.on('window:alert', (txt) => {
-        expect(txt).to.contains('Thanks for the message');
-      });
+    cy.on('window:alert', (txt) => {
+      expect(txt).to.contains('Thanks for the message');
     });
   });
 });

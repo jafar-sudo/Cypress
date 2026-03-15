@@ -1,0 +1,16 @@
+{
+  "logo": "//a[@id='nava']",
+  "homeButton": "//a[contains(@class,'nav-link')]",
+  "contactButton": "//a[normalize-space()='Contact']",
+  "aboutUsButton": "//a[normalize-space()='About us']",
+  "cartButton": "//a[@id='cartur']",
+  "loginButton": "//a[@id='login2']",
+  "signupButton": "//a[@id='signin2']",
+  "navPrevious": "//a[@class='carousel-control-prev']",
+  "navNext": "//a[@class='carousel-control-next']",
+  "banner": "//div[contains(@class,'carousel-item') and contains(@class,'active')]/img",
+  "categories": "//a[@id='cat']",
+  "phones": "//div[@id='contcont']//a[2]",
+  "laptops": "//div[@id='contcont']//a[3]",
+  "monitors": "//div[@id='contcont']//a[4]"
+}
