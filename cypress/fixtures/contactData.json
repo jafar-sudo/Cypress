@@ -1,0 +1,18 @@
+{
+  "valid": [
+    {
+      "email": "test@example.com",
+      "name": "Jafar Shathik",
+      "message": "This is an automation test using Cypress."
+    }
+  ],
+
+   "invalid": [
+    {
+      "email": "test_@.com",
+      "name": "Jafar",
+      "message": "This"
+    }
+  ]
+}
+
